@@ -2,7 +2,7 @@ import { verses } from "./data.js";
 import { drawToCanvas } from "./canvas.js";
 import { saveCreation, getHistory } from "./storage.js";
 
-// Enregistrement Service Worker
+// Enregistrement Service Worker et configuration
 if ('serviceWorker' in navigator) {
     navigator.serviceWorker.register('/js/sw.js');
 }
