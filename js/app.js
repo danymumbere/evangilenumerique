@@ -27,9 +27,26 @@ Object.keys(navButtons).forEach(id => {
     }
 });
 
-// Éditeur
+// Éditeur & Initialisation
+function generateDefault() {
+    const verseInput = document.getElementById("input-verse");
+    if (verseInput && !verseInput.value) {
+        verseInput.value = verses[0].text;
+    }
+    const text = verseInput ? verseInput.value : verses[0].text;
+    const themeSelect = document.getElementById("select-theme");
+    const theme = themeSelect ? themeSelect.value : "classic";
+    drawToCanvas("canvas-preview", text, theme);
+}
+
+document.addEventListener("DOMContentLoaded", () => {
+    generateDefault();
+    renderLibrary();
+});
+
+// Génération manuelle
 document.getElementById("btn-generate").addEventListener("click", () => {
-    const text = document.getElementById("input-verse").value;
+    const text = document.getElementById("input-verse").value || verses[0].text;
     const theme = document.getElementById("select-theme").value;
     const dataUrl = drawToCanvas("canvas-preview", text, theme);
     saveCreation({ text, theme, dataUrl });
