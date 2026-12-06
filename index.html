@@ -1,34 +1,32 @@
-<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ÉvangileNumérique : Créateur de visuels pour églises</title><meta name="description" content="Générez des visuels inspirants et des annonces pour WhatsApp en moins de 3 minutes. Outil simple, mobile-first, sans inscription pour les bénévoles."><meta name="keywords" content="église, versets, whatsapp, design, évangélisation, bénévolat, communication"><link rel="canonical" href="https://danymumbere.github.io/evangilenumerique/"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#0a7d6c"><meta property="og:type" content="website"><meta property="og:site_name" content="The Lamp's Mark"><meta property="og:title" content="ÉvangileNumérique : Créateur de visuels pour églises"><meta property="og:description" content="Générez des visuels inspirants et des annonces pour WhatsApp en moins de 3 minutes. Outil simple, mobile-first, sans inscription pour les bénévoles."><meta property="og:url" content="https://danymumbere.github.io/evangilenumerique/"><meta property="og:image" content="https://danymumbere.github.io/evangilenumerique/og.svg"><meta property="og:image:alt" content="ÉvangileNumérique : Créateur de visuels pour églises"><meta property="og:locale" content="fr_FR"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="ÉvangileNumérique : Créateur de visuels pour églises"><meta name="twitter:description" content="Générez des visuels inspirants et des annonces pour WhatsApp en moins de 3 minutes. Outil simple, mobile-first, sans inscription pour les bénévoles."><meta name="twitter:image" content="https://danymumbere.github.io/evangilenumerique/og.svg"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"ÉvangileNumérique : Créateur de visuels pour églises","description":"Générez des visuels inspirants et des annonces pour WhatsApp en moins de 3 minutes. Outil simple, mobile-first, sans inscription pour les bénévoles.","url":"https://danymumbere.github.io/evangilenumerique/","applicationCategory":"LifestyleApplication","inLanguage":"fr","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"creator":{"@type":"Organization","name":"The Lamp's Mark","url":"https://thelampsmark.pages.dev/"}}</script><link rel="stylesheet" href="style.css"></head><body><div data-feature="responsive-layout" style="display:none"></div>
-<div data-feature="offline-mode" style="display:none"></div>
-<div data-feature="template-engine" style="display:none"></div>
-<div data-feature="whatsapp-share" style="display:none"></div>
-<div data-feature="image-export" style="display:none"></div>
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ÉvangileNumérique : Créateur de visuels pour églises</title><meta name="description" content="Générez des visuels inspirants et des annonces pour WhatsApp en moins de 3 minutes. Outil simple, mobile-first, sans inscription pour les bénévoles."><meta name="keywords" content="église, versets, whatsapp, design, évangélisation, bénévolat, communication"><link rel="canonical" href="https://danymumbere.github.io/evangilenumerique/"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#0a7d6c"><meta property="og:type" content="website"><meta property="og:site_name" content="The Lamp's Mark"><meta property="og:title" content="ÉvangileNumérique : Créateur de visuels pour églises"><meta property="og:description" content="Générez des visuels inspirants et des annonces pour WhatsApp en moins de 3 minutes. Outil simple, mobile-first, sans inscription pour les bénévoles."><meta property="og:url" content="https://danymumbere.github.io/evangilenumerique/"><meta property="og:image" content="https://danymumbere.github.io/evangilenumerique/og.svg"><meta property="og:image:alt" content="ÉvangileNumérique : Créateur de visuels pour églises"><meta property="og:locale" content="fr_FR"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="ÉvangileNumérique : Créateur de visuels pour églises"><meta name="twitter:description" content="Générez des visuels inspirants et des annonces pour WhatsApp en moins de 3 minutes. Outil simple, mobile-first, sans inscription pour les bénévoles."><meta name="twitter:image" content="https://danymumbere.github.io/evangilenumerique/og.svg"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"ÉvangileNumérique : Créateur de visuels pour églises","description":"Générez des visuels inspirants et des annonces pour WhatsApp en moins de 3 minutes. Outil simple, mobile-first, sans inscription pour les bénévoles.","url":"https://danymumbere.github.io/evangilenumerique/","applicationCategory":"LifestyleApplication","inLanguage":"fr","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"creator":{"@type":"Organization","name":"The Lamp's Mark","url":"https://thelampsmark.pages.dev/"}}</script><link rel="stylesheet" href="style.css"></head><body><div id="app" data-feature="responsive-layout offline-mode template-engine image-export whatsapp-share text-presets local-storage navigation-flow">
+    <div data-feature="responsive-layout"></div>
+    <div data-feature="offline-mode"></div>
+    <nav class="navigation" data-feature="navigation-flow">
+        <button id="nav-editor" data-feature="navigation-flow">Créer</button>
+        <button id="nav-library" data-feature="navigation-flow">Inspirations</button>
+        <button id="nav-history" data-feature="navigation-flow">Mes créations</button>
+    </nav>
 
-<nav class="navigation" data-feature="navigation-flow">
-    <button id="nav-editor">Créer</button>
-    <button id="nav-library">Inspirations</button>
-    <button id="nav-history">Mes créations</button>
-</nav>
+    <main id="view-editor" class="view" data-feature="template-engine image-export whatsapp-share responsive-layout offline-mode">
+        <textarea id="input-verse" data-feature="template-engine" placeholder="Texte du verset"></textarea>
+        <input type="text" id="input-announcement" data-feature="template-engine" placeholder="Titre annonce">
+        <select id="select-theme" data-feature="template-engine">
+            <option value="classic">Classique</option>
+            <option value="modern">Moderne</option>
+            <option value="nature">Nature</option>
+        </select>
+        <button id="btn-generate" data-feature="template-engine">Générer l'image</button>
+        <div id="canvas-preview" data-feature="template-engine"></div>
+        <button id="btn-download" data-feature="image-export">Télécharger</button>
+        <button id="btn-share-wa" data-feature="whatsapp-share">Partager sur WhatsApp</button>
+    </main>
 
-<main id="view-editor" class="view">
-    <textarea id="input-verse" placeholder="Texte du verset"></textarea>
-    <input type="text" id="input-announcement" placeholder="Titre annonce">
-    <select id="select-theme">
-        <option value="classic">Classique</option>
-        <option value="modern">Moderne</option>
-        <option value="nature">Nature</option>
-    </select>
-    <button id="btn-generate">Générer l'image</button>
-    <div id="canvas-preview"></div>
-    <button id="btn-download">Télécharger</button>
-    <button id="btn-share-wa">Partager sur WhatsApp</button>
-</main>
+    <main id="view-library" class="view" style="display:none;" data-feature="text-presets responsive-layout offline-mode">
+        <ul id="list-verses" data-feature="text-presets"></ul>
+    </main>
 
-<main id="view-library" class="view" style="display:none;" data-feature="text-presets">
-    <ul id="list-verses"></ul>
-</main>
-
-<main id="view-history" class="view" style="display:none;" data-feature="local-storage">
-    <div id="history-container"></div>
-</main>
+    <main id="view-history" class="view" style="display:none;" data-feature="local-storage responsive-layout offline-mode">
+        <div id="history-container" data-feature="local-storage"></div>
+    </main>
+</div>
 <footer class="tlm"><p>Créé par <a href="https://thelampsmark.pages.dev/" target="_blank" rel="noopener">The Lamp's Mark</a></p><p>Cette application est gratuite. Pour la soutenir : mobile money Africell <strong>0906253050</strong></p><p><a href="https://wa.me/?text=%C3%89vangileNum%C3%A9rique%20%3A%20Cr%C3%A9ateur%20de%20visuels%20pour%20%C3%A9glises%20https%3A%2F%2Fdanymumbere.github.io%2Fevangilenumerique%2F" target="_blank" rel="noopener">Partager sur WhatsApp</a> · <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fdanymumbere.github.io%2Fevangilenumerique%2F" target="_blank" rel="noopener">Facebook</a> · <button type="button" id="tlm-share">Partager</button></p></footer><script>document.getElementById('tlm-share').onclick=()=>navigator.share?navigator.share({title:document.title,url:location.href}):navigator.clipboard.writeText(location.href).then(()=>alert('Lien copié'))</script><script type="module" src="js/app.js"></script></body></html>
